@@ -1,0 +1,6 @@
+{
+  "appId": "com.realdrive.game",
+  "appName": "REAL DRIVE",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
